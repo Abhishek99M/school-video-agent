@@ -1,0 +1,33 @@
+{
+  "name": "school-video-agent",
+  "version": "1.0.0",
+  "description": "AI-powered photo slideshow video generator for Instagram Reels using Remotion",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render PhotoSlideshow out/video.mp4",
+    "render:preview": "remotion render PhotoSlideshow out/preview.mp4 --scale=0.5",
+    "lint": "eslint src && tsc",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.382",
+    "@remotion/preload": "^4.0.382",
+    "@remotion/studio": "4.0.382",
+    "@remotion/tailwind-v4": "4.0.382",
+    "@remotion/transitions": "^4.0.382",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.382",
+    "tailwindcss": "4.0.0"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.382",
+    "@types/react": "19.0.0",
+    "@types/web": "0.0.166",
+    "prettier": "3.6.0",
+    "typescript": "5.8.2"
+  },
+  "packageManager": "pnpm@9.15.9"
+}
